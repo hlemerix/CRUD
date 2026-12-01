@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS crud_productos CHARACTER SET utf8mb4;
+USE crud_productos;
+CREATE TABLE IF NOT EXISTS productos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  descripcion TEXT,
+  precio DECIMAL(10,2) NOT NULL,
+  cantidad INT NOT NULL DEFAULT 0,
+  agotado TINYINT(1) NOT NULL DEFAULT 0
+);
