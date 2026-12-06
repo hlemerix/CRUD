@@ -37,6 +37,32 @@ Aplicación web CRUD para la gestión de productos e inventario. Permite registr
 - Mostrar estadísticas del inventario.
 - Responder las operaciones del backend en formato JSON.
 
+## Capturas de pantalla
+
+### Panel principal e inventario
+
+Vista del resumen del inventario, el formulario para registrar productos y la tabla con precios, existencias, estados y acciones.
+
+![Panel principal e inventario](imagenes/inventario.png)
+
+### Productos agotados
+
+Ejemplo de productos marcados como agotados: el stock aparece en cero y el estado se refleja en la lista.
+
+![Productos agotados](imagenes/productos-agotados.png)
+
+### Edición de un producto
+
+Formulario de edición con los datos del producto seleccionado y la opción para marcarlo como agotado.
+
+![Edición de un producto](imagenes/editar-producto.png)
+
+### Confirmación de registro
+
+Mensaje de éxito que aparece después de registrar correctamente un producto.
+
+![Confirmación de registro](imagenes/registro-correcto.png)
+
 ## Requisitos
 
 - WAMP Server, XAMPP u otro entorno compatible con Apache y PHP.
